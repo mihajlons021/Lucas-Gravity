@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucas Gravity Dispatch - Professional Truck Dispatch Services</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="components/testimonials.js"></script>
+    <script src="components/services.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1E40AF', // Navy blue
+                        secondary: '#B91C1C', // Red
+                        accent: '#F59E0B' // Amber
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50">
+    <custom-navbar></custom-navbar>
+
+    <!-- Hero Section -->
+    <section class="relative bg-primary text-white">
+        <div class="absolute inset-0 bg-black/40"></div>
+        <div class="relative max-w-7xl mx-auto px-4 py-32 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">Your Load. Our Priority.</h1>
+                <p class="text-xl md:text-2xl mb-8">Professional truck dispatch services across all 48 states</p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#contact" class="bg-secondary hover:bg-red-800 px-8 py-3 rounded-lg font-semibold text-white transition">Get a Quote</a>
+                    <a href="#services" class="bg-accent hover:bg-yellow-700 px-8 py-3 rounded-lg font-semibold text-white transition">Our Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- US Map Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-900">Nationwide Coverage</h2>
+                <div class="w-24 h-1 bg-secondary mx-auto mt-4"></div>
+            </div>
+            <div class="relative">
+                <img src="http://static.photos/abstract/1024x576/33" alt="US Map with coverage" class="w-full h-auto rounded-lg shadow-xl">
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="bg-white/90 p-6 rounded-lg shadow-lg max-w-md">
+                        <h3 class="text-xl font-bold text-primary mb-3">48 States Covered</h3>
+                        <p class="text-gray-700">From coast to coast, we ensure your freight moves efficiently across America's highways.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <custom-services id="services"></custom-services>
+
+    <!-- About Section -->
+    <section class="py-16 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:flex items-center gap-12">
+                <div class="lg:w-1/2 mb-8 lg:mb-0">
+                    <img src="http://static.photos/industry/640x360/45" alt="Truck dispatch center" class="rounded-lg shadow-lg w-full">
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">About Lucas Gravity Dispatch</h2>
+                    <p class="text-gray-600 mb-4">Founded with a mission to revolutionize truck dispatch services, Lucas Gravity Dispatch combines cutting-edge technology with personalized service to ensure your freight moves efficiently and profitably.</p>
+                    <p class="text-gray-600 mb-6">Our team of experienced dispatchers understands the challenges of the American transportation industry and works tirelessly to optimize every load.</p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-center">
+                            <div class="bg-primary/10 p-3 rounded-full mr-3">
+                                <i data-feather="check" class="text-primary"></i>
+                            </div>
+                            <span class="font-medium">24/7 Support</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-primary/10 p-3 rounded-full mr-3">
+                                <i data-feather="check" class="text-primary"></i>
+                            </div>
+                            <span class="font-medium">Real-time Tracking</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-primary/10 p-3 rounded-full mr-3">
+                                <i data-feather="check" class="text-primary"></i>
+                            </div>
+                            <span class="font-medium">Dedicated Dispatchers</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-primary/10 p-3 rounded-full mr-3">
+                                <i data-feather="check" class="text-primary"></i>
+                            </div>
+                            <span class="font-medium">Load Optimization</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <custom-testimonials></custom-testimonials>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold">Ready to Get Started?</h2>
+                <p class="text-xl opacity-90 mt-2">Contact our dispatch team today</p>
+                <div class="w-24 h-1 bg-accent mx-auto mt-4"></div>
+            </div>
+            <div class="bg-white rounded-lg shadow-xl p-8 max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Contact Information</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="bg-primary/10 p-2 rounded-full mr-3">
+                                    <i data-feather="mail" class="text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Email</h4>
+                                    <a href="mailto:operations@lucasgravity.com" class="text-gray-600 hover:text-primary transition">operations@lucasgravity.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-primary/10 p-2 rounded-full mr-3">
+                                    <i data-feather="clock" class="text-primary"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-900">Hours</h4>
+                                    <p class="text-gray-600">24/7 Dispatch Services</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <img src="http://static.photos/technology/320x240/12" alt="Dispatch center" class="rounded-lg">
+                        </div>
+                    </div>
+                    <div>
+                        <form class="space-y-4">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                                <input type="text" id="name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary p-3 border">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                                <input type="email" id="email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary p-3 border">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700">Phone</label>
+                                <input type="tel" id="phone" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary p-3 border">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                                <textarea id="message" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary p-3 border"></textarea>
+                            </div>
+                            <div>
+                                <button type="submit" class="w-full bg-secondary hover:bg-red-800 text-white font-bold py-3 px-4 rounded-md transition">Send Message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script>
+        feather.replace();
+    </script>
+    <script src="script.js"></script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
+</body>
+</html>
